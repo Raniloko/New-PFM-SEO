@@ -1,72 +1,24 @@
-# Pro Facility Management Website
+# Pro Facility Management – Website
 
-Eine professionelle Website für Pro Facility Management - Ihr kompetenter Partner für professionelle Facility Management Lösungen.
+Website von Pro Facility Management (www.profacilitymanagement.de).
+Ursprünglich mit Lovable gebaut (TanStack Start + Vite + Tailwind CSS), gehostet auf **Vercel**.
 
-## Leistungen
-
-- Unterhaltsreinigung
-- Teppichbodenreinigung
-- Glasreinigung
-- Industriereinigung
-- Bauendreinigung
-- Winterdienst
-- Tiefgaragenreinigung / Parkhausreinigung
-- Hausmeisterservice
-- Entrümpelung
-- Garten- und Grünflächenpflege
-
-## 🚀 Hosting bei All-Inkl
-
-Die Website wird als statische Seite gebaut und läuft auf dem All-Inkl-Webspace. Das Kontaktformular läuft über PHP.
-
-**📖 Anleitung:** [ALL-INKL-UMZUG.md](./ALL-INKL-UMZUG.md)
+## Entwicklung
 
 ```bash
 npm install
-npm run build   # erstellt den Ordner out/ -> Inhalt (inkl. .htaccess) hochladen
+npm run dev        # lokaler Entwicklungsserver
+npm run build      # Produktions-Build (auf Vercel automatisch im Vercel-Format)
 ```
 
-## Lokale Entwicklung
+## Umgebungsvariablen (Vercel → Project → Settings → Environment Variables)
 
-```bash
-# Dependencies installieren
-npm install
+| Variable | Zweck |
+|---|---|
+| `RESEND_API_KEY` | Versand der Kontaktformular-Mails über Resend (Pflicht) |
+| `HCAPTCHA_SECRET_KEY` | optional: serverseitige hCaptcha-Prüfung |
+| `VITE_HCAPTCHA_SITE_KEY` | optional: hCaptcha-Widget im Formular |
 
-# Development Server starten
-npm run dev
+## Deployment
 
-# Öffnen Sie http://localhost:3000
-```
-
-
-## 📤 Server-Anforderungen
-
-- ✅ **Kein Node.js** auf dem Server nötig
-- ✅ **PHP** (nur für das Kontaktformular, bei All-Inkl inklusive)
-- ✅ Nur ein **statischer Webserver** (Apache, Nginx, etc.)
-- ✅ Funktioniert auf All-Inkl, Strato, 1&1, Hostinger, etc.
-
-Die Website wird in reine HTML/CSS/JavaScript-Dateien umgewandelt und kann auf jedem Standard-Webserver laufen.
-
-## Technologie Stack
-
-- **Framework:** Next.js 16 (App Router)
-- **Styling:** Tailwind CSS v4
-- **UI Components:** shadcn/ui
-- **Icons:** Lucide React
-
-## Kontakt
-
-**Pro Facility Management**
-- Adresse: Ostlandstraße 5, 63796 Kahl am Main
-- E-Mail: info@profacilitymanagement.de
-- Telefon: +49 1521 4861221
-
-## Rechtliches
-
-- Geschäftsführer: Cem Bolgi
-- Gesellschafter: Ilyas Omar Daib
-
----
-
-© 2025 Pro Facility Management. Alle Rechte vorbehalten.
+Jeder Push auf den Produktions-Branch wird von Vercel automatisch gebaut und veröffentlicht.

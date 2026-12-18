@@ -1,7 +1,14 @@
-# Robots.txt für Pro Facility Management
-User-agent: *
+User-agent: Googlebot
 Allow: /
 
-# Sitemaps
-Sitemap: https://www.profacilitymanagement.de/sitemap.xml
-Sitemap: https://www.profacilitymanagement.de/sitemap-images.xml
+User-agent: Bingbot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: *
+Allow: /
