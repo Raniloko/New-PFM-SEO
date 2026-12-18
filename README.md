@@ -15,36 +15,20 @@ Eine professionelle Website für Pro Facility Management - Ihr kompetenter Partn
 - Entrümpelung
 - Garten- und Grünflächenpflege
 
-## 🚀 Website auf All-Inkl Server hochladen
+## 🚀 Hosting bei All-Inkl
 
-**📖 WICHTIG:** Lesen Sie die Datei [WIE-HOCHLADEN.md](./WIE-HOCHLADEN.md) für eine ausführliche Schritt-für-Schritt-Anleitung!
+Die Website wird als statische Seite gebaut und läuft auf dem All-Inkl-Webspace. Das Kontaktformular läuft über PHP.
 
-### Schnellstart
+**📖 Anleitung:** [ALL-INKL-UMZUG.md](./ALL-INKL-UMZUG.md)
 
-\`\`\`bash
-# 1. Pakete installieren
+```bash
 npm install
-
-# 2. Website bauen (erstellt statische HTML-Dateien)
-npm run build
-
-# 3. Der 'out' Ordner enthält jetzt alle fertigen Dateien
-# 4. Laden Sie den INHALT vom 'out' Ordner mit FileZilla hoch
-\`\`\`
-
-### Was wird erstellt?
-
-Nach `npm run build` finden Sie im **`out`** Ordner:
-- ✅ `index.html` - Ihre Startseite (wird automatisch geladen)
-- ✅ Alle Unterseiten als HTML-Dateien
-- ✅ CSS und JavaScript im `_next` Ordner
-- ✅ Alle Bilder und Assets
-
-**Wichtig:** Laden Sie **NUR den Inhalt** vom `out` Ordner auf Ihren Server hoch, nicht den Ordner selbst!
+npm run build   # erstellt den Ordner out/ -> Inhalt (inkl. .htaccess) hochladen
+```
 
 ## Lokale Entwicklung
 
-\`\`\`bash
+```bash
 # Dependencies installieren
 npm install
 
@@ -52,19 +36,13 @@ npm install
 npm run dev
 
 # Öffnen Sie http://localhost:3000
-\`\`\`
+```
 
-### Build für Produktion
-
-\`\`\`bash
-npm run build
-npm start
-\`\`\`
 
 ## 📤 Server-Anforderungen
 
 - ✅ **Kein Node.js** auf dem Server nötig
-- ✅ **Kein PHP** nötig
+- ✅ **PHP** (nur für das Kontaktformular, bei All-Inkl inklusive)
 - ✅ Nur ein **statischer Webserver** (Apache, Nginx, etc.)
 - ✅ Funktioniert auf All-Inkl, Strato, 1&1, Hostinger, etc.
 
